@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agro Forte • Futuro Sustentável</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+</head>
+<body>
+
+  <div id="hud">
+
+    <div class="logo">
+      🌱 AGRO FORTE
+    </div>
+
+    <div class="stats">
+
+      <div class="card">
+        <span>💰 Produção</span>
+        <h2 id="money">0</h2>
+      </div>
+
+      <div class="card">
+        <span>🌎 Natureza</span>
+        <h2 id="nature">100%</h2>
+      </div>
+
+      <div class="card">
+        <span>⚡ Energia</span>
+        <h2 id="energy">100%</h2>
+      </div>
+
+      <div class="card">
+        <span>👨‍🌾 Nível</span>
+        <h2 id="level">1</h2>
+      </div>
+
+    </div>
+
+    <div class="controls">
+      <h3>CONTROLES</h3>
+
+      <p>🌾 Clique para plantar</p>
+      <p>🚜 Colha plantações maduras</p>
+      <p>🏭 Evite poluir demais</p>
+      <p>♻️ Colete energia sustentável</p>
+    </div>
+
+  </div>
+
+  <div id="gameOver">
+
+    <div class="gameBox">
+
+      <h1>COLAPSO AMBIENTAL</h1>
+
+      <p id="finalScore"></p>
+
+      <button onclick="restartGame()">
+        Jogar Novamente
+      </button>
+
+    </div>
+
+  </div>
+
+  <script src="sketch.js"></script>
+
+</body>
+</html>
